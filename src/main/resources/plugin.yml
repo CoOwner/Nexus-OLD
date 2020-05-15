@@ -1,0 +1,5 @@
+name: Nexus
+version: 1
+author: OrbitGames Development Team
+main: us.vexus.hub.Hub
+depend: [ProtocolLib]
