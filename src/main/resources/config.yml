@@ -1,7 +1,7 @@
 Mongo:
   Host: "127.0.0.1"
   Port: 27017
-  DbName: "hub"
+  DbName: "nexus"
   Authentication:
     Enabled: false
     Username: "admin"
