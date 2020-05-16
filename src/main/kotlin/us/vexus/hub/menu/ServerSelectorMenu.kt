@@ -34,9 +34,9 @@ class ServerSelectorMenu : Menu() {
                                 "",
                                 "&7Includes...",
                                 "&7- Ranked & Unranked",
-                                "&7Team Fighting",
-                                "&7Hosted events",
-                                "&7Tournaments",
+                                "&7- &7Team Fighting",
+                                "&7- &7Hosted events",
+                                "&7- &7Tournaments",
                                 "&7&m-----------------------------------"
                         )
                 )
